@@ -25,6 +25,19 @@ flowchart LR
 - **State:** active — personal portfolio site.
 - **Deployed:** live at https://sebastianr.dev (Vercel, static).
 - **Run:** `npm run dev` (local); `npm run build`; `npm run pdf` (resume PDF).
+- **Linear (2026-12-19):** project remains active. The cost cleanup archived 42
+  already-terminal issues, but 23 historically archived Todo/Backlog issues
+  still represent unfinished scope; no project/repository archival or new
+  completion claim was made.
+- **Cost controls:** free Vercel/Supabase hosting, analytics and local development
+  are preserved. Optional paid Studio AI is off via `openai_api_key = ""` in
+  `supabase/config.toml`; Studio itself remains enabled. Deliberate operator
+  reactivation requires restoring `"env(OPENAI_API_KEY)"` and restarting the
+  local Supabase stack; this can incur paid-provider usage.
+- **Remaining account work:** `GUA-912` owns provider-console access, billing and
+  key-revocation evidence; configuration changes do not establish cancellation
+  or zero ongoing bills. `GUA-905` remains the portfolio closure gate. New
+  paused work resumes only with explicit operator authorization and re-scoping.
 
 ## Disclosure
 
